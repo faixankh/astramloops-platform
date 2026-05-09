@@ -1,0 +1,14 @@
+api_key_header: x-api-key
+demo_api_key: demo-mlops-key
+roles:
+  admin:
+    - train
+    - deploy
+    - promote
+    - view_predictions
+  analyst:
+    - view_experiments
+    - view_drift
+    - run_batch_inference
+  service:
+    - predict

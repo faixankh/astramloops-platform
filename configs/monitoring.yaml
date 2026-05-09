@@ -1,0 +1,8 @@
+slo:
+  p95_latency_ms: 150
+  error_rate_max: 0.02
+  drift_warning: 0.08
+  drift_critical: 0.18
+prometheus:
+  scrape_interval: 15s
+  metrics_path: /metrics

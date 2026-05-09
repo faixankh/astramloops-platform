@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-05-01",
+    "overall_drift_score": 0.082,
+    "status": "normal"
+  },
+  {
+    "date": "2026-05-03",
+    "overall_drift_score": 0.097,
+    "status": "normal"
+  },
+  {
+    "date": "2026-05-05",
+    "overall_drift_score": 0.121,
+    "status": "watch"
+  },
+  {
+    "date": "2026-05-07",
+    "overall_drift_score": 0.138,
+    "status": "watch"
+  },
+  {
+    "date": "2026-05-09",
+    "overall_drift_score": 0.149,
+    "status": "warning"
+  }
+]

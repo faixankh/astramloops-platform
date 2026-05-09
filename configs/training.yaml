@@ -1,0 +1,10 @@
+dataset_path: data/processed/training.csv
+target: label_churn
+models:
+  - logistic_regression
+  - random_forest
+  - hist_gradient_boosting
+promotion_thresholds:
+  min_roc_auc: 0.87
+  min_f1: 0.78
+  max_drift_score: 0.18

@@ -1,0 +1,15 @@
+{
+  "report_id": "drift_20260509_0900",
+  "reference_rows": 4200,
+  "current_rows": 1600,
+  "overall_drift_score": 0.149,
+  "status": "warning",
+  "feature_scores": {
+    "customer_tenure": 0.071,
+    "monthly_spend": 0.221,
+    "support_tickets": 0.184,
+    "contract_type": 0.093,
+    "region": 0.176
+  },
+  "recommended_action": "monitor_and_prepare_retraining_candidate"
+}

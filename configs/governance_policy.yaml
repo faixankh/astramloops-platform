@@ -1,0 +1,26 @@
+model_promotion_policy:
+  required_gates:
+    - data_contract_validation
+    - model_card_presence
+    - auc_delta_gate
+    - latency_regression_gate
+    - drift_gate
+    - error_budget_gate
+    - audit_record_created
+  thresholds:
+    min_auc_delta: 0.003
+    max_latency_regression_pct: 8.0
+    max_overall_drift_score: 0.18
+    min_data_quality_pass_rate: 0.97
+    max_error_budget_burn: 1.0
+  approval:
+    required_for_candidate_to_production: true
+    approvers:
+      - ml-platform-owner
+      - product-risk-owner
+rollback_policy:
+  auto_rollback_conditions:
+    - p95_latency_ms > 150
+    - error_rate > 0.01
+    - drift_score > 0.25
+    - prediction_disagreement_rate > 0.07

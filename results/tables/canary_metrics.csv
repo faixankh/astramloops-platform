@@ -1,0 +1,5 @@
+metric,stable,candidate
+stable_p95_latency_ms,91,96
+error_rate,0.0028,0.0031
+auc,0.924,0.931
+calibration_error,0.025,0.019

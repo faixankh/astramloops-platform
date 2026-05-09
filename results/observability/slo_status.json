@@ -1,0 +1,11 @@
+{
+  "availability_target": 0.995,
+  "observed_availability": 0.9972,
+  "p95_latency_target_ms": 150,
+  "p95_latency_ms": 91,
+  "p99_latency_ms": 138,
+  "error_rate_target": 0.01,
+  "error_rate": 0.0028,
+  "error_budget_burn": 0.61,
+  "status": "within_budget"
+}

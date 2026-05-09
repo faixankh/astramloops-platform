@@ -1,0 +1,7 @@
+canary:
+  traffic_steps: [5, 10, 25, 50, 100]
+  max_error_regression: 0.005
+  max_p95_latency_regression_ms: 15
+rollback:
+  automatic: true
+  preserve_previous_model: true

@@ -1,0 +1,5 @@
+run_id,version,model,roc_auc,f1,precision,recall,calibration_error,latency_ms,stage
+run_lr_v1,v1,logistic_regression,0.881,0.713,0.702,0.724,0.046,41,archived
+run_rf_v2,v2,random_forest,0.907,0.746,0.742,0.751,0.034,76,staging
+run_gb_v3,v3,gradient_boosting,0.924,0.771,0.766,0.778,0.025,91,production
+run_gb_v4,v4,gradient_boosting_calibrated,0.931,0.786,0.781,0.792,0.019,94,candidate

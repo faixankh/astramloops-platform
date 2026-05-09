@@ -1,0 +1,29 @@
+[
+  {
+    "alert_id": "alert_drift_001",
+    "severity": "warning",
+    "name": "Feature drift elevated",
+    "status": "open",
+    "owner": "ml-platform",
+    "trigger": "PSI monthly_spend > 0.2",
+    "created_at": "2026-05-09T09:05:00Z"
+  },
+  {
+    "alert_id": "alert_quality_002",
+    "severity": "info",
+    "name": "Small range violation count observed",
+    "status": "observing",
+    "owner": "data-platform",
+    "trigger": "range_violations > 0",
+    "created_at": "2026-05-09T09:11:00Z"
+  },
+  {
+    "alert_id": "alert_canary_003",
+    "severity": "info",
+    "name": "Canary within rollback limit",
+    "status": "observing",
+    "owner": "ml-platform",
+    "trigger": "canary p95 < 150ms",
+    "created_at": "2026-05-09T09:18:00Z"
+  }
+]

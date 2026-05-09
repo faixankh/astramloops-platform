@@ -1,0 +1,33 @@
+dataset: customer_churn_prediction
+version: 1.0
+primary_key: customer_id
+target: churn
+columns:
+  customer_tenure:
+    type: numeric
+    min: 0
+    max: 120
+    nullable: false
+  monthly_spend:
+    type: numeric
+    min: 0
+    max: 1000
+    nullable: false
+  support_tickets:
+    type: integer
+    min: 0
+    max: 50
+    nullable: false
+  contract_type:
+    type: categorical
+    values: [monthly, annual, enterprise]
+    nullable: false
+  region:
+    type: categorical
+    values: [NA, EU, APAC, LATAM]
+    nullable: false
+quality_gates:
+  max_missing_rate: 0.01
+  max_duplicate_rate: 0.005
+  max_schema_violation_rate: 0.002
+  min_rows: 1000

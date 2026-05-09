@@ -1,0 +1,38 @@
+{
+  "dataset": "data/processed/training.csv",
+  "rows": 4200,
+  "columns": 6,
+  "pass_rate": 0.986,
+  "missing_rate": 0.002,
+  "duplicate_rate": 0.001,
+  "schema_violations": 3,
+  "range_violations": 2,
+  "status": "passed_with_warnings",
+  "checks": [
+    {
+      "name": "schema_compatibility",
+      "status": "passed",
+      "score": 1.0
+    },
+    {
+      "name": "missingness",
+      "status": "passed",
+      "score": 0.998
+    },
+    {
+      "name": "duplicate_rows",
+      "status": "passed",
+      "score": 0.999
+    },
+    {
+      "name": "numeric_ranges",
+      "status": "warning",
+      "score": 0.994
+    },
+    {
+      "name": "categorical_domain",
+      "status": "passed",
+      "score": 1.0
+    }
+  ]
+}

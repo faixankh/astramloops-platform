@@ -1,0 +1,6 @@
+feature,psi,status
+customer_tenure,0.071,normal
+monthly_spend,0.221,warning
+support_tickets,0.184,warning
+contract_type,0.093,normal
+region,0.176,watch

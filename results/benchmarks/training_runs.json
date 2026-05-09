@@ -1,0 +1,50 @@
+[
+  {
+    "run_id": "run_lr_v1",
+    "version": "v1",
+    "model": "logistic_regression",
+    "roc_auc": 0.881,
+    "f1": 0.713,
+    "precision": 0.702,
+    "recall": 0.724,
+    "calibration_error": 0.046,
+    "latency_ms": 41,
+    "stage": "archived"
+  },
+  {
+    "run_id": "run_rf_v2",
+    "version": "v2",
+    "model": "random_forest",
+    "roc_auc": 0.907,
+    "f1": 0.746,
+    "precision": 0.742,
+    "recall": 0.751,
+    "calibration_error": 0.034,
+    "latency_ms": 76,
+    "stage": "staging"
+  },
+  {
+    "run_id": "run_gb_v3",
+    "version": "v3",
+    "model": "gradient_boosting",
+    "roc_auc": 0.924,
+    "f1": 0.771,
+    "precision": 0.766,
+    "recall": 0.778,
+    "calibration_error": 0.025,
+    "latency_ms": 91,
+    "stage": "production"
+  },
+  {
+    "run_id": "run_gb_v4",
+    "version": "v4",
+    "model": "gradient_boosting_calibrated",
+    "roc_auc": 0.931,
+    "f1": 0.786,
+    "precision": 0.781,
+    "recall": 0.792,
+    "calibration_error": 0.019,
+    "latency_ms": 94,
+    "stage": "candidate"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "deployment_id": "prod-v3",
+    "model_version": "v3",
+    "traffic": 90,
+    "status": "serving",
+    "p95_latency_ms": 91,
+    "error_rate": 0.0028,
+    "rollback_ready": true
+  },
+  {
+    "deployment_id": "canary-v4",
+    "model_version": "v4",
+    "traffic": 10,
+    "status": "observing",
+    "p95_latency_ms": 96,
+    "error_rate": 0.0031,
+    "rollback_ready": true
+  },
+  {
+    "deployment_id": "shadow-v4",
+    "model_version": "v4",
+    "traffic": 0,
+    "status": "shadow",
+    "p95_latency_ms": 94,
+    "error_rate": 0.0,
+    "rollback_ready": false
+  }
+]

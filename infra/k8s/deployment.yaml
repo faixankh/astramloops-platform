@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: astramloops-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: astramloops-api
+  template:
+    metadata:
+      labels:
+        app: astramloops-api
+    spec:
+      containers:
+        - name: api
+          image: astramloops-api:latest
+          ports:
+            - containerPort: 8000
+          env:
+            - name: ASTRAMLOPS_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: astramloops-secrets
+                  key: api-key
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: astramloops-api
+spec:
+  selector:
+    app: astramloops-api
+  ports:
+    - port: 8000
+      targetPort: 8000

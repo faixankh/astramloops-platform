@@ -1,0 +1,21 @@
+{
+  "title": "AstraMLOps Production Monitoring",
+  "panels": [
+    {
+      "title": "Prediction Volume",
+      "type": "timeseries"
+    },
+    {
+      "title": "p95 Latency",
+      "type": "timeseries"
+    },
+    {
+      "title": "Drift Score",
+      "type": "gauge"
+    },
+    {
+      "title": "Error Rate",
+      "type": "stat"
+    }
+  ]
+}

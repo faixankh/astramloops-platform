@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "raw_events",
+      "type": "source",
+      "label": "raw customer events"
+    },
+    {
+      "id": "data_contract",
+      "type": "contract",
+      "label": "schema + quality policy"
+    },
+    {
+      "id": "feature_view_v1",
+      "type": "features",
+      "label": "customer_churn_features:v1"
+    },
+    {
+      "id": "training_run_v4",
+      "type": "experiment",
+      "label": "run_gb_v4"
+    },
+    {
+      "id": "model_v4",
+      "type": "model",
+      "label": "candidate model v4"
+    },
+    {
+      "id": "shadow_eval",
+      "type": "evaluation",
+      "label": "shadow evaluation"
+    },
+    {
+      "id": "canary_v4",
+      "type": "deployment",
+      "label": "10% canary"
+    },
+    {
+      "id": "slo_monitor",
+      "type": "monitoring",
+      "label": "SLO + drift monitors"
+    }
+  ],
+  "edges": [
+    [
+      "raw_events",
+      "data_contract"
+    ],
+    [
+      "data_contract",
+      "feature_view_v1"
+    ],
+    [
+      "feature_view_v1",
+      "training_run_v4"
+    ],
+    [
+      "training_run_v4",
+      "model_v4"
+    ],
+    [
+      "model_v4",
+      "shadow_eval"
+    ],
+    [
+      "shadow_eval",
+      "canary_v4"
+    ],
+    [
+      "canary_v4",
+      "slo_monitor"
+    ]
+  ]
+}
